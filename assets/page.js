@@ -28,6 +28,9 @@ addEventListener('scroll', upd, {passive:true}); upd();
 /* spotlight headline */
 document.querySelectorAll('.spot').forEach(el => {
   if (reduce) return;
+  // the gradient layer is a copy of the heading, added here so search engines read the heading once
+  const base = el.querySelector('.base');
+  if (base && !el.querySelector('.paint')) { const p = base.cloneNode(true); p.className = 'paint'; p.setAttribute('aria-hidden', 'true'); el.appendChild(p); }
   let tx=.5,ty=.5,x=.5,y=.5,r=0,tr=0;
   el.addEventListener('pointermove', e => { const b = el.getBoundingClientRect(); tx=(e.clientX-b.left)/b.width; ty=(e.clientY-b.top)/b.height; tr=1; });
   el.addEventListener('pointerleave', () => tr=0);

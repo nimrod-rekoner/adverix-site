@@ -1,0 +1,38 @@
+# Adverix
+
+> Adverix (adverix.co) is an ecommerce and growth studio. It designs, builds and runs online stores and websites, and grows them with marketing, email and AI. Clients work with one team directly on WhatsApp. Ecommerce is the focus, mostly fashion, jewelry, art and design brands; Adverix also builds and grows websites for service businesses. Founded by Nimrod Bash, who spent over ten years in performance marketing, ad tech and user acquisition, including running the official marketing agency for Wix.com.
+
+- Platforms: mostly Shopify, plus WordPress/WooCommerce, Webflow or custom code when a project needs it.
+- Tools: Klaviyo, Google Ads, Meta Ads, GA4.
+- Clients: works remotely with clients across the US, with calls in the client's time zone.
+- Pricing: depends on scope; a clear price is given after a free first call, before work starts.
+- Ownership: the client owns the store, domain, content and accounts.
+- Contact: WhatsApp or phone +1 917 975 8217 (https://wa.me/19179758217), info@adverix.co
+
+## Services
+- [E-commerce & Shopify stores](https://adverix.co/ecommerce.html): stores designed to sell, from homepage to checkout
+- [Shopify store management](https://adverix.co/shopify-management.html): monthly management of Shopify stores
+- [Website management & care](https://adverix.co/website-management.html): updates, security, speed and content every month
+- [Web design & development](https://adverix.co/web-design.html): custom sites and features built around the brand
+- [Website redesign](https://adverix.co/website-redesign.html)
+- [Marketing & email](https://adverix.co/advertising.html): Google, Meta and email flows
+- [SEO + GEO](https://adverix.co/seo-geo.html): ranking on Google and being cited in AI answers
+- [Custom systems, AI & automation](https://adverix.co/systems-ai.html)
+- [Logo design & branding](https://adverix.co/branding.html)
+- [Social media design](https://adverix.co/social-media.html)
+- [All services](https://adverix.co/services.html)
+
+## Industries
+- [Fashion & jewelry](https://adverix.co/fashion-jewelry.html)
+- [E-commerce & DTC](https://adverix.co/ecommerce-dtc.html)
+- [All industries](https://adverix.co/industries.html)
+
+## Work
+- [May Mashiah case study](https://adverix.co/case-may-mashiah.html): Adverix designs, builds and manages the Shopify store for fashion label May Mashiah on a monthly retainer
+- [Selected work](https://adverix.co/work.html)
+
+## About
+- [About Adverix](https://adverix.co/about.html)
+- [How we work](https://adverix.co/how-we-work.html): free call, written plan and price, design approval, build and launch, ongoing growth
+- [Contact](https://adverix.co/contact.html)
+- [Hebrew version of the site](https://adverix.co/he/)
