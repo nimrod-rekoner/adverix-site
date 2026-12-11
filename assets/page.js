@@ -48,9 +48,9 @@ document.querySelectorAll('form[data-wa]').forEach(f => f.addEventListener('subm
     if (v) lines.push(el.dataset.q + ': ' + v);
   });
   const text = lines.join('\n');
-  if (lang === 'he') window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  if (lang === 'he' || f.dataset.channel === 'wa') window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
   else location.href = 'mailto:info@adverix.co?subject=' + encodeURIComponent(f.dataset.wa) + '&body=' + encodeURIComponent(text);
-  setTimeout(() => { location.href = f.dataset.thanks; }, 600);
+  if (f.dataset.thanks) setTimeout(() => { location.href = f.dataset.thanks; }, 600);
 }));
 
 /* filter chips (work + blog) */
